@@ -33,4 +33,4 @@ done
 
 The script will look through your built application’s Frameworks folder and make sure only the architectures you’re building for are present in each Framework.
 
-Thanks to Daniel Kennett
+Thanks to [Daniel Kennett](http://ikennd.ac/blog/2015/02/stripping-unwanted-architectures-from-dynamic-libraries-in-xcode/).
